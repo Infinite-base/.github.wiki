@@ -26,7 +26,7 @@ Detailed documentation to help you understand and utilize Infinite Lingo effecti
 ## Development
 
 Guidelines and resources for developers involved in the development of Infinite Lingo:
-
+- [Technical Paper](https://docs.google.com/document/d/1FANzrkZLugkzPi5DZlapWLYSVpzHDAKAAQ4UFcdmYc0/edit#heading=h.s8qznpwn1u5i) - Integrating Learning Agent System with CMS and Interactive Modules
 
 
 ## Community and Contributions
